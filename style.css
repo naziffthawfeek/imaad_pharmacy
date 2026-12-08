@@ -524,12 +524,15 @@ button {
   overflow: hidden;
   border-radius: 22px;
   margin-top: 13px;
-  background: linear-gradient(
-    145deg,
-    #FBE7E9,
-    #F0C7CC 60%,
-    #F8E3E6
-  );
+  background: #F3D8DB;
+}
+
+.hero-pharmacy-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
 }
 
 .art-circle {
